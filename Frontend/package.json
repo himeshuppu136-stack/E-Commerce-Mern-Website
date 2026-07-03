@@ -1,0 +1,12 @@
+{
+  "name": "frontend-root",
+  "private": true,
+  "scripts": {
+    "dev": "npm run dev --prefix e-commerce",
+    "build": "npm run build --prefix e-commerce",
+    "lint": "npm run lint --prefix e-commerce",
+    "preview": "npm run preview --prefix e-commerce"
+  },
+  "dependencies": {
+  }
+}
